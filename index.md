@@ -11,6 +11,34 @@ Reply2AI is a browser extension for Chrome, Edge, Brave, Opera, Vivaldi and Fire
 - Comments stay in your browser. No account, no server, no analytics, no remote code.
 - English and Hungarian interface.
 
+## Supported sites
+
+Reply2AI starts automatically on these AI chat sites:
+
+| Site | Address |
+|---|---|
+| Gemini | gemini.google.com |
+| Google AI Studio | aistudio.google.com |
+| ChatGPT | chatgpt.com |
+| Claude | claude.ai |
+| Microsoft Copilot | copilot.microsoft.com |
+| Microsoft 365 Copilot | m365.cloud.microsoft |
+| Perplexity | perplexity.ai |
+| DeepSeek | chat.deepseek.com |
+| Grok | grok.com |
+| Mistral Le Chat | chat.mistral.ai |
+| Meta AI | meta.ai |
+| Qwen Chat | chat.qwen.ai |
+| Kimi | kimi.com |
+| Z.ai | chat.z.ai |
+| Poe | poe.com |
+| HuggingChat | huggingface.co/chat |
+| Duck.ai | duck.ai |
+
+On any other chat site, click the Reply2AI toolbar button (or press Alt+Shift+C) to use it in generic mode.
+
+Reply2AI is an independent project. It is not affiliated with or endorsed by the operators of these services; product names are trademarks of their respective owners.
+
 ## Privacy
 
 [Privacy policy](privacy.html)
@@ -27,6 +55,7 @@ If something does not work on a chat site, open the Reply2AI panel → ⚙ → A
 
 A Reply2AI böngészőbővítmény AI-chatekhez: az AI válaszában kijelölt részekhez kommentet írsz, és egy kattintással, idézetekkel együtt beilleszted őket a chatbe.
 
+- [Támogatott oldalak](#supported-sites) (17 AI-chatoldal, más oldalon általános mód)
 - [Adatvédelmi nyilatkozat](privacy.html#magyarul)
 - Támogatás, hibajelzés: **[tongdevs@exion.hu](mailto:tongdevs@exion.hu)**
 
