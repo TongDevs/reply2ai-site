@@ -4,7 +4,7 @@ title: Reply2AI – Privacy Policy / Adatvédelmi nyilatkozat
 
 # Reply2AI – Privacy Policy / Adatvédelmi nyilatkozat
 
-Effective / Hatályos: 2026-11-27 · Version / Verzió: 0.5.1 · Developer / Fejlesztő: TongDevs
+Effective / Hatályos: 2026-12-05 · Version / Verzió: 0.5.2 · Developer / Fejlesztő: TongDevs
 
 [English](#english) · [Magyarul](#magyarul) · [Reply2AI home](./)
 
@@ -16,7 +16,7 @@ Effective / Hatályos: 2026-11-27 · Version / Verzió: 0.5.1 · Developer / Fej
 
 **What the extension handles**
 - On supported AI chat sites, the text passages you select (quotes) and the comments you write about them.
-- The path of the page URL (e.g. `/c/123`), so comments stay attached to the right conversation.
+- The path of the page URL (e.g. `/c/123`), so comments stay attached to the right conversation. For AI answers in Google Search, a short checksum derived from the search term (not the term itself).
 - Your settings (interface language, language of the pasted message, opening sentence, panel size) and any custom selectors you enter under ⚙ Advanced.
 - In "same as the conversation" mode, it determines the language from the answers' text locally in your browser. That text is not stored or sent anywhere.
 
@@ -46,7 +46,7 @@ Effective / Hatályos: 2026-11-27 · Version / Verzió: 0.5.1 · Developer / Fej
 
 **Mit kezel a bővítmény?**
 - A támogatott AI-chatoldalakon az általad kijelölt szövegrészeket (idézeteket) és a hozzájuk írt megjegyzéseidet.
-- A beszélgetés azonosítására az oldal címének útvonalát (pl. `/c/123`), hogy a kommentek a megfelelő beszélgetéshez tartozzanak.
+- A beszélgetés azonosítására az oldal címének útvonalát (pl. `/c/123`), hogy a kommentek a megfelelő beszélgetéshez tartozzanak. A Google-keresés AI-válaszainál a keresett kifejezésből képzett rövid ellenőrzőösszeget (a kifejezést magát nem).
 - A beállításaidat (felület nyelve, a beillesztett üzenet nyelve, bevezető mondat, panelméret) és a ⚙ Haladó részben megadott saját szelektorokat.
 - A „beszélgetés nyelvén” módban a válaszok szövegéből helyben, a böngészőben megállapítja a nyelvet. A szöveget nem tárolja és nem küldi el.
 

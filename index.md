@@ -18,6 +18,7 @@ Reply2AI starts automatically on these AI chat sites:
 | Site | Address |
 |---|---|
 | Gemini | gemini.google.com |
+| Google Search – AI Overview and AI Mode | google.com/search, google.hu/search |
 | Google AI Studio | aistudio.google.com |
 | ChatGPT | chatgpt.com |
 | Claude | claude.ai |
@@ -35,7 +36,7 @@ Reply2AI starts automatically on these AI chat sites:
 | HuggingChat | huggingface.co/chat |
 | Duck.ai | duck.ai |
 
-On any other chat site, click the Reply2AI toolbar button (or press Alt+Shift+C) to use it in generic mode.
+On other Google country domains (e.g. google.de) and on any other chat site, click the Reply2AI toolbar button (or press Alt+Shift+C) to use it in generic mode.
 
 Reply2AI is an independent project. It is not affiliated with or endorsed by the operators of these services; product names are trademarks of their respective owners.
 
@@ -55,7 +56,7 @@ If something does not work on a chat site, open the Reply2AI panel → ⚙ → A
 
 A Reply2AI böngészőbővítmény AI-chatekhez: az AI válaszában kijelölt részekhez kommentet írsz, és egy kattintással, idézetekkel együtt beilleszted őket a chatbe.
 
-- [Támogatott oldalak](#supported-sites) (17 AI-chatoldal, más oldalon általános mód)
+- [Támogatott oldalak](#supported-sites) (18 AI-felület, köztük a Google-keresés AI-válaszai; más oldalon általános mód)
 - [Adatvédelmi nyilatkozat](privacy.html#magyarul)
 - Támogatás, hibajelzés: **[tongdevs@exion.hu](mailto:tongdevs@exion.hu)**
 
